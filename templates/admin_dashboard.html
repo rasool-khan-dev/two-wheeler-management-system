@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | Two-Wheeler Service Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="relative min-h-screen bg-cover bg-center"
+    style="background-image: url(&quot;/static/images/bg-bike.jpg&quot;)"
+  >
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black bg-opacity-50 backdrop-blur-sm"></div>
+
+    <!-- Dashboard Container -->
+    <div class="relative z-10 min-h-screen p-6">
+      <!-- Header -->
+      <div class="max-w-6xl mx-auto mb-8">
+        <div
+          class="bg-gradient-to-br from-black/40 via-gray-900/50 to-black/40 backdrop-blur-xl rounded-2xl shadow-2xl border border-orange-500/30 p-8"
+        >
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-600 rounded-full flex items-center justify-center shadow-lg shadow-orange-500/50"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h1 class="text-4xl font-bold text-white tracking-tight">
+                  Admin Dashboard
+                </h1>
+                <p class="text-orange-400/90 text-sm font-medium mt-1">
+                  Two-Wheeler Service Management System
+                </p>
+              </div>
+            </div>
+            <a
+              href="/logout"
+              class="group flex items-center gap-2 px-6 py-3 bg-red-600/80 hover:bg-red-700 text-white rounded-lg font-semibold transition-all duration-200 hover:scale-105 border border-red-500/50"
+            >
+              <svg
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"
+                />
+              </svg>
+              Logout
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard Cards -->
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Add Service Card -->
+        <a
+          href="/admin/add-service"
+          class="group relative bg-gradient-to-br from-black/40 via-gray-900/50 to-black/40 backdrop-blur-xl rounded-2xl shadow-2xl border border-orange-500/30 hover:border-orange-500/60 transition-all duration-300 overflow-hidden hover:scale-[1.02] hover:shadow-orange-500/20"
+        >
+          <!-- Decorative corner -->
+          <div
+            class="absolute top-0 left-0 w-20 h-20 border-t-2 border-l-2 border-orange-500/60 rounded-tl-2xl"
+          ></div>
+
+          <div class="p-8">
+            <div class="flex items-start gap-6">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-600 rounded-xl flex items-center justify-center shadow-lg shadow-orange-500/50 group-hover:scale-110 transition-transform duration-300"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 6v6m0 0v6m0-6h6m-6 0H6"
+                  />
+                </svg>
+              </div>
+              <div class="flex-1">
+                <h2
+                  class="text-2xl font-bold text-white mb-2 group-hover:text-orange-400 transition-colors"
+                >
+                  Add Service
+                </h2>
+                <p class="text-gray-300 text-sm leading-relaxed">
+                  Create and register new service entries for two-wheeler
+                  maintenance and repairs.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="mt-6 flex items-center text-orange-400 font-semibold group-hover:translate-x-2 transition-transform"
+            >
+              <span class="text-sm">Manage Services</span>
+              <svg
+                class="w-5 h-5 ml-2"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 7l5 5m0 0l-5 5m5-5H6"
+                />
+              </svg>
+            </div>
+          </div>
+        </a>
+
+        <!-- View Services Card -->
+        <a
+          href="/admin/view-services"
+          class="group relative bg-gradient-to-br from-black/40 via-gray-900/50 to-black/40 backdrop-blur-xl rounded-2xl shadow-2xl border border-orange-500/30 hover:border-orange-500/60 transition-all duration-300 overflow-hidden hover:scale-[1.02] hover:shadow-orange-500/20"
+        >
+          <!-- Decorative corner -->
+          <div
+            class="absolute bottom-0 right-0 w-20 h-20 border-b-2 border-r-2 border-orange-500/60 rounded-br-2xl"
+          ></div>
+
+          <div class="p-8">
+            <div class="flex items-start gap-6">
+              <div
+                class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-600 rounded-xl flex items-center justify-center shadow-lg shadow-orange-500/50 group-hover:scale-110 transition-transform duration-300"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"
+                  />
+                </svg>
+              </div>
+              <div class="flex-1">
+                <h2
+                  class="text-2xl font-bold text-white mb-2 group-hover:text-orange-400 transition-colors"
+                >
+                  View Services
+                </h2>
+                <p class="text-gray-300 text-sm leading-relaxed">
+                  Browse, search, and manage all registered service records and
+                  customer information.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="mt-6 flex items-center text-orange-400 font-semibold group-hover:translate-x-2 transition-transform"
+            >
+              <span class="text-sm">View All Records</span>
+              <svg
+                class="w-5 h-5 ml-2"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M13 7l5 5m0 0l-5 5m5-5H6"
+                />
+              </svg>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Quick Stats (Optional) -->
+      <div class="max-w-6xl mx-auto mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div
+          class="bg-gradient-to-br from-black/30 via-gray-900/40 to-black/30 backdrop-blur-lg rounded-xl p-6 border border-orange-500/20"
+        >
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-gray-400 text-sm font-medium">Total Services</p>
+              <p class="text-3xl font-bold text-white mt-1">
+                {{ total_services }}
+              </p>
+            </div>
+            <div
+              class="w-12 h-12 bg-orange-500/20 rounded-lg flex items-center justify-center"
+            >
+              <svg
+                class="w-6 h-6 text-orange-400"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-gradient-to-br from-black/30 via-gray-900/40 to-black/30 backdrop-blur-lg rounded-xl p-6 border border-orange-500/20"
+        >
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-gray-400 text-sm font-medium">Active Today</p>
+              <p class="text-3xl font-bold text-white mt-1">
+                {{ active_today }}
+              </p>
+            </div>
+            <div
+              class="w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center"
+            >
+              <svg
+                class="w-6 h-6 text-green-400"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-gradient-to-br from-black/30 via-gray-900/40 to-black/30 backdrop-blur-lg rounded-xl p-6 border border-orange-500/20"
+        >
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-gray-400 text-sm font-medium">Pending</p>
+              <p class="text-3xl font-bold text-white mt-1">
+                {{ pending_services }}
+              </p>
+            </div>
+            <div
+              class="w-12 h-12 bg-yellow-500/20 rounded-lg flex items-center justify-center"
+            >
+              <svg
+                class="w-6 h-6 text-yellow-400"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+       
+      </div>
+       <footer
+          class="mt-10 py-4 text-center text-sm text-gray-400 border-t border-gray-600/30"
+        >
+          <p>
+            Developed by
+            <span class="text-orange-400 font-semibold">Rasool Khan</span>
+          </p>
+          <p>
+            Roll No: <span class="text-gray-300">SB230380</span> | BCA Final
+            Year Project
+          </p>
+          <p class="text-xs mt-1">Two-Wheeler Service Management System</p>
+        </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <title>{% block title %}Two-Wheeler Management{% endblock %}</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+  <body>
+    <header>
+      <h2>Two-Wheeler Service Management System</h2>
+      <nav>
+        <a href="/logout">Logout</a>
+      </nav>
+    </header>
+
+    <main>{% block content %}{% endblock %}</main>
+
+    <footer>
+      <p>© 2026 Two-Wheeler Management</p>
+    </footer>
+
+    <footer
+      class="mt-10 py-4 text-center text-sm text-gray-400 border-t border-gray-600/30"
+    >
+      <p>
+        Developed by
+        <span class="text-orange-400 font-semibold"
+          >Rasool Khan</span
+        >
+      </p>
+      <p>
+        Roll No: <span class="text-gray-300">SB230380</span> | BCA Final
+        Year Project
+      </p>
+      <p class="text-xs mt-1">Two-Wheeler Service Management System</p>
+    </footer>
+  </body>
+</html>
